@@ -35,7 +35,7 @@ function updateActiveNav() {
 window.addEventListener('scroll', updateActiveNav);
 window.addEventListener('load', updateActiveNav);
 
-// Smooth scrolling
+// Smooth scrolling for navigation links
 document.querySelectorAll('.nav-link, .btn-primary, .btn-outline').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
         const href = this.getAttribute('href');
@@ -73,10 +73,10 @@ if (sendMessageBtn) {
     });
 }
 
-// Footer year
+// Update footer year
 const footerYear = document.querySelector('.footer-container p');
 if (footerYear) {
-    footerYear.innerHTML = `Siva M © ${new Date().getFullYear()} · Software Developer · Nagercoil, India`;
+    footerYear.innerHTML = `SIVA M © ${new Date().getFullYear()} · SOFTWARE DEVELOPER · NAGERCOIL, INDIA`;
 }
 
 // Navbar scroll effect
@@ -91,4 +91,4 @@ window.addEventListener('scroll', () => {
     }
 });
 
-console.log('✅ Portfolio loaded! Style matches NR design');
+console.log('✅ Portfolio loaded!');
